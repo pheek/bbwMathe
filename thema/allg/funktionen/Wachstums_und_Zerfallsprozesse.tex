@@ -83,9 +83,9 @@ c) (challenge) Wer hat über alle Jahre in der Summe mehr Taschengeld?
 
 \begin{definition}{Wachstum}{}\index{Wachstum|textbf}
   Die Grundform des exponentiellen Wachstums wird beschrieben durch die Funktion
-$$f(x): x \mapsto a^x$$
+$$f(x): x \mapsto A^x$$
   bzw.
-  $$y = a^x$$
+  $$y = A^x$$
 \end{definition}
 
 \subsubsection*{Aufgaben}
@@ -131,9 +131,9 @@ Die Grundform für Zerfallsprozesse lautet:
 
 \begin{definition}{Zerfall}{}\index{Zerfall|textbf}
   Die Grundform des exponentiellen Zerfalls wird beschrieben durch die Funktion
-$$f(x): x \mapsto a^x$$
+$$f(x): x \mapsto A^x$$
   bzw.
-  $$y = a^x$$
+  $$y = A^x$$
 \end{definition}
 
 
@@ -143,8 +143,8 @@ $$f(x): x \mapsto a^x$$
   Faktor $a$:
 
   \begin{itemize}
-    \item \LoesungsRaumLen{40mm}{$a>1$: Wachstum}\vspace{3mm}
-    \item \LoesungsRaumLen{40mm}{$0<a<1$: Zerfall}
+    \item \LoesungsRaumLen{40mm}{$A>1$: Wachstum}\vspace{3mm}
+    \item \LoesungsRaumLen{40mm}{$0<A<1$: Zerfall}
   \end{itemize}
   
 \end{gesetz}
@@ -153,7 +153,7 @@ $$f(x): x \mapsto a^x$$
 \begin{bemerkung}{$x$-Richtung}{}
   Exponentielle Prozesse laufen meist in der Zeit ab. Somit wird
   die $x$-Achse zur Zeitachse und meist mit $t$ (Time) bezeichnet:
-  $$f(t) = a^t$$
+  $$f(t) = A^t$$
   \end{bemerkung}
 
 
@@ -224,7 +224,7 @@ eine \textbf{allgemeinere Form der Exponentialfunktion}.
 
 
 \begin{gesetz}{Exponentialfunktion mit frei wählbarem Startwert}{}
-$$f: y = \LoesungsRaumLen{40mm}{b\cdot{}a^x}$$
+$$f: y = \LoesungsRaumLen{40mm}{b\cdot{}A^x}$$
 
 Auch hier gibt der Parameter $a$ den Wachstumsfaktor pro Zeiteinheit $e_x$ an.
 
@@ -244,10 +244,10 @@ Begründung:
 \TNTeop{
   Gegeben $x_1$ und $x_2 = x_1 + 1$. So ist
 
-  $y_1 = b\cdot{}a^{x_1}$ und $y_2 = b\cdot{}a^{x_2}$.
+  $y_1 = b\cdot{}A^{x_1}$ und $y_2 = b\cdot{}A^{x_2}$.
 
-  $y_1\cdot{}a = f(x_1)\cdot{}a = b\cdot{}a^{x_1}\cdot{}a=
-  b\cdot{}a^{x_1+1} = b\cdot{}a^{x_2} = f(x_2) = y_2$
+  $y_1\cdot{}A = f(x_1)\cdot{}A = b\cdot{}A^{x_1}\cdot{}A=
+  b\cdot{}A^{x_1+1} = b\cdot{}A^{x_2} = f(x_2) = y_2$
 }
 \newpage
 
@@ -328,7 +328,7 @@ Algenpopulation beschreibt...
 
 \begin{bbwFillInTabular}{c|c|c||c|c|c|c|c|c|c|c}\hline
   Tage       & $t$ & \cellcolor{gray!75}\noTRAINER{\hspace{2cm}} & 0            & \tiny{1-4} & 5            & \tiny{6-9} & 10           & \tiny{11-14} & 15           &\\\hline
-  Fläche     & $A$ & \TRAINER{$20\cdot v$}    &  \TRAINER{20}\noTRAINER{\hspace{15mm}} &  \cellcolor{gray!75}    &  \TRAINER{40}\noTRAINER{\hspace{15mm}} &    \cellcolor{gray!75}  &  \TRAINER{80}\noTRAINER{\hspace{15mm}} &         \cellcolor{gray!75}       &  \TRAINER{160}\noTRAINER{\hspace{15mm}} &\\\hline
+  Fläche     & $F$ & \TRAINER{$20\cdot v$}    &  \TRAINER{20}\noTRAINER{\hspace{15mm}} &  \cellcolor{gray!75}    &  \TRAINER{40}\noTRAINER{\hspace{15mm}} &    \cellcolor{gray!75}  &  \TRAINER{80}\noTRAINER{\hspace{15mm}} &         \cellcolor{gray!75}       &  \TRAINER{160}\noTRAINER{\hspace{15mm}} &\\\hline
   Intervalle & $z$ & \TRAINER{$=\frac{t}{5}$}    & \TRAINER{0}  &  \cellcolor{gray!75}    & \TRAINER{1.}  & \cellcolor{gray!75}     & \TRAINER{2.}  &   \cellcolor{gray!75}             & \TRAINER{3.} &\\\hline
   Potenz     &\TRAINER{$2^z$} & \TRAINER{$=2^\frac{t}{5}$}     & \TRAINER{$2^0=2^{\frac{0}{5}}$}  &   \cellcolor{gray!75}   & \TRAINER{$2^1=2^{\frac{5}{5}}$}  &   \cellcolor{gray!75}   & \TRAINER{$2^2=2^{\frac{10}{5}}$}  &  \cellcolor{gray!75}              & \TRAINER{$2^3=2^{\frac{15}{5}}$} &\\\hline
   Faktor    & $v$ & \TRAINER{$=2^z$}    & \TRAINER{1}  &  \cellcolor{gray!75}    & \TRAINER{2}  &   \cellcolor{gray!75}   & \TRAINER{4}  &    \cellcolor{gray!75}            & \TRAINER{8} &\\\hline
@@ -638,7 +638,7 @@ Zu Punkt 5.\GESO{ (optional)}: »Wie sieht es mit der Basis $\e$ aus?» $f(t) = 
  
 $$2\cdot{} f(0) = f(5)$$
   Funktionsterm einsetzen:
-  $$2 \cdot{} b\cdot{} e^{m\cdot{} 0} = b\cdot{} e^{m\cdot{} 5}$$
+  $$2 \cdot{} b\cdot{} \e^{m\cdot{} 0} = b\cdot{} \e^{m\cdot{} 5}$$
 
   $$2 = e^{m\cdot{}5}$$
   Beidseitig logarithmieren ($\ln$):
@@ -646,7 +646,7 @@ $$2\cdot{} f(0) = f(5)$$
   $$m = \frac{\ln(2)}{5} \approx 0.1386$$
 
   Somit lautet die Funktion:
-  $$f(t) \approx  b\cdot{} e^{0.1386\cdot{} t}$$
+  $$f(t) \approx  b\cdot{} \e^{0.1386\cdot{} t}$$
   
   Bedeutung: Gerade $g(t): y=0.1386\cdot{}t+b$ zeichnen: Dies ist die
   Tangente an die Exponentialfunktion $b\cdot{}2^\frac{t}{5} = b\cdot{}4^\frac{t}{10}$
