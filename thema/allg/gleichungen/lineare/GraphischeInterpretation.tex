@@ -5,48 +5,34 @@
 
 \newpage
 \subsection{Graphische Interpretation}
-Graphische Interpretation der Grundform:
 
-In der Form
-$$ax+b=0$$
-ist $a$ die Steigung\footnote{Steigung: Eine Einheit nach rechts: Um wie viele Einheiten steigt die Gerade an?} der Geraden und $b$ der Abschnitt\index{Achsenabschnitt} auf der $y$-Achse\footnote{$y$-Achsenabschnitt: Wo schneidet die Gerade die $y$-Achse.}:
+\textbf{Beispiel}
 
-\bbwCenterGraphic{6cm}{allg/gleichungen/img/LineareGleichungsfunktion.png}
-%  \begin{center}
-%   \raisebox{-1cm}{\includegraphics[width=6cm]{img/LineareGleichungsfunktion.png}}
-%  \end{center}
+Wir können Gleichungen auch lösen, indem wir die Terme links und
+rechts des Gleichheitszeichens als Funktionen auffassen:
 
-  \paragraph{Charakteristische Punkte}
-  Die charakteristischen Punkte (spezielle Punkte) der linearen
-  Funktion in Grundform sind
+$$\sqrt{2}(x+5)=3x+\sqrt{7}-\frac{x}4$$
 
-  \begin{itemize}
-  \item $b$ = $y$-Achsenabschnitt: Wo schneidet die Gerade die $y$-Achse?
-  \item $a$ = Steigung der Geraden pro eine Einheit nach rechts (in $x$-Richtung)
-  \item $\frac{-b}{a}$ = Lösung der Gleichung $ax+b=0$. Dies ist der $x$-Achsenabschnitt.
-  \end{itemize}
-\newpage
-
-Mit diesem Gedanken können wir lineare Gleichungen auch lösen, wenn
-diesen nicht in der Grundform stehen:
-
-$$3x+1 = 2x$$
-
-
-$\text{term1} := 3x+1$\\
-  $\text{term2} := 2x$\\
-  solve($\text{term1}=\text{term2}$, $x$)\\
-  Diese letzte Variante hat den Vorteil, dass wir die Terme leicht als Funktionen in $x$ auffassen können und diese im Graph-Modus sofort anzeigen können:
+$\text{term1(x)} := \sqrt{2}(x+5)$\\
+$\text{term2(x)} := 3x+\sqrt{7}-\frac{x}4$\\
+  solve($\text{term1(x)}=\text{term2(x)}$, $x$)\\
+  Diese Variante hat den Vorteil, dass wir die Terme leicht als Funktionen in $x$ auffassen können und diese im Graph-Modus sofort anzeigen können:
   \begin{enumerate}
     \item Neue «Page» (1.2) erstellen (+page) als Graph. 
-    \item Tippe $f1(x)=\text{term1}$
+    \item Tippe $f1(x)=\text{term1(x)}$
     \item Tippe \fbox{CTRL} \fbox{G} (oder mehrmals die \fbox{TAB}-Taste), um die Eingabezeile wieder zu aktivieren.
-      \item $f2(x)=\text{term2}$
+      \item $f2(x)=\text{term2(x)}$
   \end{enumerate}
 
 \bbwCenterGraphic{6cm}{tals/gl1/img/nspire_zwei_gleichungen.png}
 %  \begin{center}
 %   \raisebox{-1cm}{\includegraphics[width=6cm]{img/nspire_zwei_gleichungen.png}}
 %  \end{center}
-  Der Schnittpunkt der beiden Geraden zeigt die Variable $x$ (hier $-1$) und den Wert der beiden Terme (links bzw. rechts) des Gleichheitszeichens als Variable $y$ (hier $-2$) an.
+  Der Schnittpunkt der beiden Geraden zeigt die Variable $x$ (hier
+  $\approx -3.31$) und den Wert der beiden Terme (links bzw. rechts)
+  des Gleichheitszeichens als Variable $y$ (hier $\approx 11.76$) an.
 
+
+\aufgabenFarbe{Lösen Sie Graphisch: $x+3 = 4-\frac{x}2$}
+\TRAINER{$x=\frac23; y=\frac{11}3$}
+\newpage
