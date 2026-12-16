@@ -24,7 +24,7 @@ Machen Sie Beispiele von periodischen Vorgängen
 \begin{itemize}
   \item \TRAINER{Wellen: Schallwellen / Wasser}
     \noTRAINER{......................................}
-  \item \TRAINER{Tageslänge, Jahresrythmus}
+  \item \TRAINER{Tageslänge, Jahresrhythmus}
     \noTRAINER{......................................}
   \item \TRAINER{Gezeiten}
     \noTRAINER{......................................}
@@ -100,16 +100,23 @@ Wertebereiche an:
 \subsection*{Referenzaufgabe}
 Berechnen Sie $\tan(150\degre)$ von Hand.
 
-\TNT{6}{Wir sehen in der Skizze von S. \pageref{tangensfunktion}, dass
+\noTRAINER{\bbwCenterGraphic{14cm}{tals/trig4/img/tangensGeogebra.png}}
+\TRAINER{\bbwCenterGraphic{8cm}{tals/trig4/img/tangensGeogebra.png}}
+
+
+\TNTeop{Wir sehen in der Skizze von S. \pageref{tangensfunktion}, dass
 der Tangens von $150\degre$ $30\degre$ links von der
 $180\degre$-Markierung im negativen Bereich ist.
 
 Wegen den Symmetrien muss somit $\tan(150\degre) = -\tan(30\degre)$
-sein. Das letztere kennen wir schon: $$\tan(30\degre) = \frac{\sin(30\degre)}{\cos(30\degre)} = \frac{\sqrt{3}}2 : \frac{1}{2} = \sqrt{3}$$
+sein. Das letztere kennen wir schon: $$\tan(30\degre) = \sin(30\degre)
+: \cos(30\degre) = \frac12 : \frac{\sqrt{3}}{2} = \frac{2}{2\sqrt{3}} = \frac{\sqrt3}{3}$$
 
-Damit ist $\tan(150\degre) = - \frac{\sqrt{3}}2$
+Damit ist $\tan(150\degre) = \frac{-\sqrt{3}}3$
 
 }%% end TNT
+\newpage
+
 
 
 \subsection*{Aufgaben}
@@ -196,37 +203,35 @@ $$y = f(\varphi) = 0.7 \cdot \sin(1.5\cdot(\varphi - 20\degre))$$
 \renewcommand{\bbwFunctionColour}{gray!30}\noTRAINER{\trigsysDsin{}}
 \renewcommand{\bbwFunctionColour}{blue}\TRAINER{\trigsysDFct{2*0.7*sin(1.5*(50*\x-20))}}
 
+Vorgehen: Charakteristische Punkte
+
 \TNTeop{
-Wir kennen:
 
+  1. Mittellinie ($\sin(0\degre)  = 0$)
 
-1.
-$$\sin(0\degre)  = 0$$
+  Sei $f(\varphi) = 0.7\cdot{}\sin(1.5\cdot{}(\varphi - 20\degre)) =
+  0.7\cdot{}\sin(0\degre) = 0$
 
-Wir können also $0.7\cdot{}\sin(0\degre)$ leicht berechnen:
-$0.7\cdot{}\sin(0\degre) = 0$
+  Substitution $0\degre = 1.5\cdot{}(\varphi-20\degre)$
+$$\Longrightarrow  \varphi - 20\degre = 0\degre \Longrightarrow \varphi = 20\degre$$
+$$\Longrightarrow f({\color{orange}20\degre}) = 0.7\cdot{}(1.5\cdot{}({\color{orange}20\degre} - 20\degre)) = 0$$
+  (einzeichnen $f(20\degre)=0$)
+  
 
-Ansatz
-$$0.7 \cdot \sin(1.5\cdot(\varphi - 20\degre)) = 0.7\cdot{}\sin(0\degre)$$
-und somit
-$$1.5\cdot(\varphi - 20\degre) = 0\degre \Longrightarrow  \varphi - 20\degre =
-0\degre \Longrightarrow \varphi = 20\degre$$
-(einzeichnen)
+2. Hochpunkt $\sin(90\degre)  = 1$
 
+  Sei $f(\varphi) = 0.7\cdot{}\sin(1.5\cdot{}(\varphi - 20\degre)) =
+  0.7\cdot{}\sin(90\degre) = 0.7\cdot{}1 = 0.7$
 
-2.
-$$\sin(90\degre)  = 1$$
+  Substitution $90\degre = 1.5\cdot{}(\varphi-20\degre)$
+  $$\Longrightarrow 90\degre : 1.5 = \varphi - 20\degre$$
+  $$\Longrightarrow 60\degre = \varphi - 20\degre \Longrightarrow   80\degre = \varphi$$
 
-Wir können also $0.7\cdot{}\sin(90\degre)$ leicht berechnen:
-$0.7\cdot{}\sin(90\degre) = 0.7$
-
-Ansatz:
-$$0.7 \cdot \sin(1.5\cdot(\varphi - 20\degre)) = 0.7\cdot{}\sin(90\degre)$$
-und somit
-$$1.5\cdot(\varphi - 20\degre) = 90\degre \Longrightarrow  \varphi - 20\degre =
-60\degre \Longrightarrow \varphi = 80\degre$$
-(einzeichnen)
-
+$$\Longrightarrow f({\color{orange}80\degre}) =
+  0.7\cdot{}\sin(1.5\cdot{}({\color{orange}80\degre} - 20\degre)) =
+  0.7\cdot{}\cdot{}\sin(90\degre) = 0.7$$
+  (einzeichnen $f(80\degre)=0.7$)
+  
 Die restlichen Punkte entstehen durch Symmetrie
 }%% 
 %% implizit\newpage
@@ -274,8 +279,8 @@ $y = -1.8 \cdot{} \cos(1.2\cdot{}(\varphi+50\degre))$
 
 \subsection*{Aufgaben}
 
-\aufgabenFarbe{Zeichnen Sie die Funktion $y=\sin\left(x+\frac{3\pi}{2}\right)\TRAINER{=-\cos(x)}$.}
-\TNT{4}{
+\aufgabenFarbe{Skizzieren Sie die Funktion $y=\sin\left(x+\frac{3\pi}{2}\right)\TRAINER{=-\cos(x)}$.}
+\TNT{6}{
   ... das ist die $-\cos(x)$-Funktion ...
 }
 
@@ -320,7 +325,7 @@ Wird zusätzlich eine Phasenverschiebung in $x$-Richtung vorgenommen, so lautet 
   Funktionsgraph in positiver $x$-Richtung um $\phi$ verschoben.} $\phi$
 
 \item Das \textit{offset} $c$ hat keine offizielle Bezeichnung; wird jedoch
-  manchmal als «Mittellinie» oder «Ruhelage» bezeichnet.
+  meist als «Mittellinie» oder «Ruhelage» bezeichnet.
 \end{itemize}
 \end{gesetz}
 
@@ -344,10 +349,18 @@ vorkommt, gilt:
 
 \subsection*{Aufgaben}
 
+Referenzaufgabe S. 140 Aufg. 13. d)
+
+\TNT{6}{
+  $\widehat{y} = 1; c=-2; \omega = \frac{1}{2}; \phi = \frac{\pi}{2}$
+  ergo $$f(x) = 1\cdot{}\sin\left(\frac{1}{2}\cdot{}\left(x-\frac{\pi}2\right)\right) + (-2)$$
+}
+
 %%\TALSAadBFWG{116ff}{165. a) e) g), 167., 179.}
-\TALSAadBMTG{140ff}{13. a) b), 23. und 21. b) c) e) challenge: d)}
+\TALSAadBMTG{140ff}{13. a) b), 23. und 21. b) c) e)}
 
 \TALSAadBMTG{175}{16. a) b) e)}
 
+\TALSAadBMTG{140ff}{challenge 21. d)}
 
 \TRAINER{\TALS{Aufgabe 21. d) ist der Einstieg in die Arkusfunktionen}}
