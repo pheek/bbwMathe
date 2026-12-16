@@ -57,43 +57,26 @@ Typischerweise sind wir bei Bernoulli-Experimenten an der
 Zufallsvariable $X$ interessiert, welche angibt, wie oft ein Erfolg
 eingetreten ist: $X$ hat also die Werte 0, 1, 2, 3, 4, ..., $n$.
 \end{bemerkung}
-
-\textbf{Kein} Bernoulli-Experiment ist beispielsweise das Ziehen von zwei Bällen aus
-einer Urne mit drei gelben und sechs orangefarbenen Bällen \textbf{ohne} diese
-jeweils zurückzulegen; denn dabei verändern sich die
-Wahrscheinlichkeiten der verbleibenden Bälle nach jedem Herausnehmen.
 \newpage
 
 
-\paragraph{Beispiele von Bernoulli-Experimenten}
+\paragraph{Beispiele}\,\\
 
-\begin{itemize}
-\item
+
 In einer Urne liegen zehn Kugeln: vier blaue und sechs grüne. Ein
 Einzelexperiment besteht darin, genau eine Kugel zu ziehen, die Farbe
 zu notieren und die Kugel sogleich wieder zurückzulegen.
 Das Gesamtexperiment besteht darin, fünf Einzelexperimente
 durchzuführen. Jedesmal ist die Wahrscheinlichkeit, eine blaue Kugel
-zu erwischen, gleich groß und wir sprechen von einem Bernoulli-Experiment.
+zu erwischen, gleich groß und wir sprechen von einem
+Bernoulli-Experiment.
 
-\item Vierfaches Drehen am Glücksrad: Wie groß ist die
-  Wahrscheinlichkeit, genau zweimal «Gewinn» zu erzielen, wenn pro
-  Drehung ein Gewinn mit 28 \% Wahrscheinlichkeit auftritt?
 
-\item Siebenfaches Würfeln mit einem Spielwürfel, bei dem wir
-  interessiert sind, wie groß die Wahrscheinlichkeit ist, dass genau fünf mal ein kleinerer Wurf als eine \epsdice{3} gewürfelt wird.
-  
-\item
-Es müssen aber nicht immer Würfel, Münzen oder Kugeln in Urnen sein:
-Der Torwart Alex Calderoni\footnote{Alex Calderoni * 1976: Bekannter
-  italienischer Torwart beim Fußballspiel (Quelle Wikipedia 2022).}
-fängt womöglich einen Ball mit einer
-Wahrscheinlichkeit von 38\,\%.
-Wie groß ist die Wahrscheinlichkeit, dass er genau sechs von zehn Torschüssen
-abfangen kann?
-\end{itemize}
+\textbf{Kein} Bernoulli-Experiment ist beispielsweise das Ziehen von zwei Bällen aus
+einer Urne mit drei gelben und sechs orangefarbenen Bällen \textbf{ohne} diese
+jeweils zurückzulegen; denn dabei verändern sich die
+Wahrscheinlichkeiten der verbleibenden Bälle nach jedem Herausnehmen.
 
-\TRAINER{Diese Aufgaben allenfalls auch aufs Stochastik-Aufgabenblatt.}
 \newpage
 
 
@@ -202,6 +185,43 @@ hat?}
 }%% end TNT
 
 
+\aufgabenFarbe{Fünffaches Drehen am Glücksrad: Wie groß ist die
+  Wahrscheinlichkeit, dabei genau zweimal «Gewinn» zu erzielen, wenn pro
+  Drehung ein Gewinn mit 28 \% Wahrscheinlichkeit auftritt?}
+\TNT{4}{
+  $$P(X=2) = {5 \choose 2} \cdot{} \left(0.28\right)^2 \cdot{}
+  \left(1-0.28\right)^{5-2} \approx 29.26\,\%$$
+}%% end TNT
+%
+
+ 
+\aufgabenFarbe{Es müssen aber nicht immer Würfel, Münzen oder Kugeln in Urnen sein:
+Der Torwart Alex Calderoni (* 1976: Bekannter
+  italienischer Torwart beim Fußballspiel, Quelle Wikipedia 2022)
+fängt womöglich einen Ball mit einer Wahrscheinlichkeit von 38\,\%.
+Wie groß ist die Wahrscheinlichkeit, dass er genau drei von zehn Torschüssen
+abfangen kann?}
+\TNTeop{
+  $$P(X=3) = {10 \choose 3} \cdot{} \left(0.38\right)^3 \cdot{}
+  \left(1-0.38\right)^{10-3} \approx 23.19\,\%$$
+}%% end TNT \implicit \newpage
+
+
+
+\aufgabenFarbe{In Hinterfultigen fährt ein Bus, der nur auf Verlangen
+  anhält. Da er einige Stationen vorher auch nur auf Verlangen anhält,
+  kommt es in 5\,\% der Fälle vor, dass er in Hinterfultigen zu früh
+  vorbei fährt und Alexia, die immer Pünktlich an der Bushaltestation
+  ist, ihren Bus nach Bern verpasst.
+%
+  Wie groß ist die Wahrscheinlichkeit, dass Alexia den Bus innerhalb
+  von 200 Tagen genau zehn Mal verpasst?}
+\TNT{4}{
+  $$P(X=10) = {200 \choose 10} \cdot{} \left(0.05\right)^{10} \cdot{}
+  \left(0.95\right)^{200-10} \approx 12.83\,\%$$
+}%% end TNT
+
+ 
 \aufgabenFarbe{Maturaprüfungen:\\2016 (GESO) Aufgabe 11 (Geburten)\\2017 (GESO) Aufgabe 17. (borkenkäferresistent)\\2018 (GESO) Serie 1 Aufg. 16. (Papayasendung)\\2018 (GESO) Serie 2 Aufg. 15. (Sprössling)\\2018 (GESO) Serie 3 Aufg. 14. (Ikosaeder)}
 
 
@@ -213,7 +233,13 @@ hat?}
 \begin{beispiel}{Hygienemasken}{}
   0.2\,\% der hergestellten Hygienemasken sind defekt. Ich kaufe 1000
   Stk. Wie groß ist die Wahrscheinlichkeit, dass weniger als 6 defekt sind?
-  \end{beispiel}
+\end{beispiel}
+
+\TRAINER{Die Aufgabe ist nicht zum Rechnen gedacht sondern dient
+  lediglich als Motivation. (Lsg: 98.354\,\%)
+
+  Die Aufgabe dazu folgt später im Skript.
+}
 \newpage
 
 Basketballspieler «Basil Ballisti» trifft mit einer
@@ -247,7 +273,7 @@ $$... + {20 \choose 17}\cdot{} 0.85^{17} \cdot{0.15}^3$$
 }%% END TNT
 
 Dies können wir auch mit dem Summenzeichen ($\Sigma$) schreiben:
-$$P(X\le 17) = \LoesungsRaumLang{\sum_{k=0}^{17} {20 \choose k} \cdot 0.85^k \cdot 0.15^{20-k}}$$
+$$P(X\le 17) = \LoesungsRaumLang{\sum_{k=0}^{17} \left( {20  \choose k} \cdot 0.85^k \cdot 0.15^{20-k}\right) }$$
 
 \newpage
 \textbf{Taschenrechner}:
@@ -337,7 +363,9 @@ b) ... maximal eine \epsdice{6} zu werfen?\\
 c) ... höchstens eine \epsdice{6} zu werfen?\\
 d) ... nicht viermal eine eine \epsdice{6} zu werfen?\\
 e) ... mehr als dreimal eine \epsdice{6} zu werfen?\\
+f) ... zwischen drei- und fünfmal eine \epsdice{6} zu werfen?
 }%% end Aufgabenfarbe
+
 \TNTeop{
 a) $P(X=4) = {10 \choose 4} \cdot{} \left( \frac16 \right)^4 \cdot{}
 \left(\frac56\right)^6 \approx 5.43\,\%$
@@ -352,6 +380,8 @@ d) $P(X \ne 4) = 1- P(X = 4) \approx 1 - 0.0543 = 94.57\,\%$
 e) $P(X > 3) = 1-P(X\le 3) = 1 - \sum_{k=0}^{3} {10 \choose k} \cdot{} \left( \frac16 \right)^k \cdot{}
 \left(\frac56\right)^{10-k} \approx 6.97\,\%$
 
+f) $P(3 < X < 5) = P(X=4) \approx 5.43\,\%$ Das ist die selbe Aufgabe
+wie Teilaufgabe a)
 }%% end TNTeop (implicit \newpage)
 
 
