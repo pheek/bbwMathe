@@ -28,94 +28,43 @@ entweder am Einheitskreis, mittels der Cosinus-Funktion oder mit dem
 Taschenrechner herausfinden und schlussendlich auf den vorgegebenen
 Definitionsbereich einschränken müssen.
 
-\subsubsection{Eine Lösung von Hand}
-
-Substituiere
-
-\TNT{4.8}{
-  $$y = 2x + \frac{\pi}9$$
-
-  $$\cos(y) = 0.5$$
-
-  $$y= \frac{\pi}3 = 60\degre$$
-}
-
-Rücksubstitution:
-$$ 2x+\frac{\pi}9 = \TRAINER{\frac{\pi}3}$$
-\TNT{3.6}{
-  $$  18x + \pi = 3\pi$$
-  $$x=\frac{2\pi}{18} = \frac{\pi}9 $$
-}%%%
-
-Probe:
+\subsubsection{Lösung von Hand}
 \TNTeop{
-  $x= \frac{\pi}9$
+$$\cos\left(2x+\frac{\pi}9\right) = 0.5$$
+$$y:=2x+\frac{\pi}9$$
 
-  $\cos\left(2\cdot{}\frac\pi9 + \frac\pi9\right) =
-  \cos\left(\frac{3\pi}9\right) = \cos\left(\frac{\pi}3\right) = 0.5$
-}
-%% \newpage
+$$\Longrightarrow \cos(y)=0.5$$
 
-\subsubsection{Alle Lösungen im Definitionsbereich}
-\textbf{Lösungsidee:} Substitution:
-Wir setzen wieder $y := 2x + \frac{\pi}{9}$ und erhalten somit:
+$$y= \left\{
+\begin{array}{ll}
+ 60\degre\pm n\cdot{}360\degre &  = \frac{\pi}3  \pm 2n\pi \\
+300\degre\pm n\cdot{}360\degre &  = \frac{5\pi}3 \pm 2n\pi \\
+\end{array}
+\right. $$
 
-\TNT{2}{
-$$y:= 2x+\frac{\pi}{3} \Longrightarrow \cos(y) = 0.5.$$
-}
+Rücksubstitution
 
+$$y= \left\{
+\begin{array}{ll}
+  60\degre\pm n\cdot{}360\degre &  = 2x + \frac{\pi}9 = 2x+20\degre \\
+ 300\degre\pm n\cdot{}360\degre &  = 2x + \frac{\pi}9 = 2x+20\degre \\
+\end{array}
+\right. $$
 
-$y$ ablesen ($\cos$-Funktion bzw. Einheitskreis):
+Nun $-20\degre$ und $:2$ rechnen:
 
+$$y= \left\{
+\begin{array}{ll}
+  20\degre\pm n\cdot{}180\degre &  = x \\
+ 140\degre\pm n\cdot{}180\degre &  = x \\
+\end{array}
+\right. $$
 
-\TNT{2}{$y_1= \frac{\pi}{3}$  und   $y_2=\frac{5\pi}{3}$
-}
+$\mathbb{L}_x = \{ 20\degre, 140\degre, 200\degre, 320\degre \}
+    = \{ \frac{\pi}9, \frac{7\pi}9, \frac{10\pi}9, \frac{16\pi}9\}$
 
+}%% end TNT implicit \newpage
 
-Alle periodischen Lösungen (auch negative!):
-
-\TNT{4}{
-  $$y_1 ={\color{blue} \frac{\pi}{3} + z\cdot{}2\pi: z\in\mathbb{Z}}$$
-  
-  $$y_2 = {\color{green}\frac{5\pi}{3}+ z\cdot{}2\pi: z\in\mathbb{Z}}$$
-}
-
-
-Rücksubstituton $y_1$:
-\TNT{6}{
-  $${\color{blue}y_1= 2x_1 + \frac{\pi}{9}}$$
-
-  $${\color{blue}\frac\pi3 + z\cdot{}2\pi = 2x_1 + \frac{\pi}{9}}$$
-  $${\color{blue}\frac{2\pi}9 + z\cdot{}2\pi = 2x_1}$$
-  $${\color{blue}\frac{\pi}9  + z\cdot{}\pi = x_1}$$
-}%% end TNT
-
-Analog ${\color{ForestGreen}x_2}$:
-\TNTeop{
-${\color{ForestGreen}\frac{5\pi}{3} + z\cdot{}2\pi = 2x_2 +
-    \frac{\pi}{9}}$.
-
-  Ebenfalls durch Abziehen von $\frac{\pi}{9}$ und Halbieren ergibt sich
-
-  $${\color{ForestGreen}x_2 = \frac{7\pi}{9} + z\cdot{}\pi.}$$
-}%% end TNTeop
-%% implicit \newpage
-
-
-Als allerletztes gilt es noch durch «Abzählen» herauszufinden, welche
-der Lösungen im vorgegebenen Definitionsbereich $\DefinitionsMenge{} =
-[0, 2\pi[$ liegen:
-
-    $$x_1= \frac\pi9 + z\cdot{}\pi     \TRAINER{ \text{ also } \frac{\pi}{9} \text{ und } \frac{\pi}{9}+1\cdot{}\pi = \frac{10\pi}{9}}$$
-    \TNT{4}{}
-    $$x_2= \frac{7\pi}9 + z\cdot{}\pi  \TRAINER{ \text{ also } \frac{7\pi}9  \text{ und } \frac{7\pi}9 +1\cdot{}\pi = \frac{16\pi}9}$$
-    \TNT{4}{}
-
-      \vspace{5mm}
-
-      $$\lx = \LoesungsRaumLen{80mm}{\left\{ \frac\pi9; \frac{7\pi}9;
-        \frac{10\pi}9; \frac{16\pi}9\right\}}$$
-      
 \newpage
 
 
