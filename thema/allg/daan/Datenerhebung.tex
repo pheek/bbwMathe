@@ -203,17 +203,26 @@ Bei vielen Messungen interessiert uns in erster Linie das
   schon bekannt sein (nur die Notation vielleicht nicht) und so haben
   wir schon etwas zum Rechnen.}
 
-\begin{gesetz}{Summe aller Werte}{}
-  $$\overline{x} \cdot{} n = \text{ Summe aller Werte}$$
+\begin{gesetz}{Summe aller Werte}{}\index{Summe}\index{Summenzeichen}\index{$\Sigma$}
+  $$\overline{x} \cdot{} n = \Sigma = \text{ Summe aller Werte}$$
 \end{gesetz}
 
 \subsection*{Referenzaufgabe}
-Von einer Messreihe sind bekannt:
+In einer Messreihe wurde folgendes erfasst:
 
 $$\overline{x}_{\text{alt}} = 35 \text{ und } n=17$$
-Wenn ich von der Messreihe den fälschlich gemessenen Wert 44 entferne und den korrekten Wert 33 hinzunehme, erhalte ich den neuen korrekten Mittelwert:
+Wenn ich davon den fälschlich gemessenen Wert 44 entferne und die
+beiden korrekten Werte 33 und 36 hinzunehme, erhalte ich den neuen korrekten Mittelwert:
 
-$$\overline{x}_{\text{neu}} = \frac{\text{neue Summe}}{17} = \LoesungsRaumLen{50mm}{\frac{\overline{x}_{\text{alt}} \cdot{} 17 - 44 + 33}{17} \approx 34.35}$$
+$$\overline{x}_{\text{neu}} = \frac{\text{neue Summe}}{17} =
+\LoesungsRaumLen{50mm}{    {\frac{
+      \overbrace{\overline{x}_{\text{alt}} \cdot{} 17\vphantom{\sqrt{7}}}^{\text{alte Summe}} - 44  + 33 + 36}{18}}  \approx 34.\overline{4}}$$
+%% das \vphantom ist nur da, damit die geschweifte Klammer nicht so an
+%% der alten Summe klebt.
+\newpage
+
+
+
 
 \subsection*{Aufgaben}
 
